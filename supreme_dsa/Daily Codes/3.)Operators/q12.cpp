@@ -1,0 +1,8 @@
+//adress of operator
+#include<iostream>
+using namespace std ;
+int main()
+{
+    int a =10;
+    cout<<"Address of a ="<<&a<<endl;
+}
